@@ -1,0 +1,4 @@
+{
+  "install": "[ ! -d '/agent/repos/Grok' ] || cd '/agent/repos/Grok' || exit $?\ntest -f README.md\necho \"Grok environment ready\"",
+  "start": ""
+}
